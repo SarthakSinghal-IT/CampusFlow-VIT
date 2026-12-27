@@ -1,0 +1,1 @@
+ChatGPT Codex developed the schema, request handlers, documentation and tests, and executed the local test suite. The tests use temporary SQLite databases and synthetic accounts. No real campus records were accessed. This is a local prototype, not a deployed VIT service.
